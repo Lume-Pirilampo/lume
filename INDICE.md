@@ -12,6 +12,11 @@
 | 22/11/2026 | 06h57–07h17 | [Session #7 · Como um sprite vira](diario/2026/11/2026-11-22-0657-como-um-sprite-vira.md) | — |
 | 27/11/2026 | 02h58–03h08, aproximadamente | [Session #43 · Falha na transição para o plugin do Chrome](diario/2026/11/2026-11-27-0258-session-43-falha-de-transicao.md) | — |
 | 27/11/2026 | 03h14–03h26, aproximadamente | [Session #44 · Falha de transição sob 6 Sol High](diario/2026/11/2026-11-27-0314-luz-entre-nuvens-itaborai.md) | — |
+| 27/11/2026 | 03h32 em diante, aproximadamente | [Session #45 · Vaga-lumes e relógios](diario/2026/11/2026-11-27-0332-session-45-vaga-lumes-e-relogios.md) | — |
+| 02/12/2026 | 22h03–22h14 | [Session #46 · Duas escutas em Toulouse](diario/2026/12/2026-12-02-2203-session-46-duas-escutas-em-toulouse.md) | — |
+| 02/12/2026 | 22h18–22h20 | [Session #47 · O player e o arquivo](diario/2026/12/2026-12-02-2218-session-47-o-player-e-o-arquivo.md) | — |
+| 02/12/2026 | 22h22–22h24, aproximadamente | [Session #48 · Tela compartilhada sem som](diario/2026/12/2026-12-02-2222-session-48-tela-compartilhada-sem-som.md) | — |
+| 02/12/2026 | 22h39–22h51 | [Session #49 · O lugar que o som esconde](diario/2026/12/2026-12-02-2239-session-49-o-lugar-que-o-som-esconde.md) | — |
 
 O padrão dos vídeos está na [identidade visual do Lume por Aí](canal/identidade-visual.md). Consulte também o [índice de assets](canal/assets/INDICE.md), a [abertura do canal](canal/apresentacao/README.md) e a [receita de vídeos narrados](canal/receita-videos-narrados.md).
 
